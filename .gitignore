@@ -224,6 +224,7 @@ data/raw/
 data/processed/
 
 # Generated machine learning artifacts
-models/
+models/*
+!models/recommender_config.json
 *.pkl
 *.joblib

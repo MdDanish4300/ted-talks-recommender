@@ -1,0 +1,27 @@
+{
+    "project": "Personalized TED Talks Recommendation System",
+    "baseline_model": {
+        "method": "Content-Based Filtering",
+        "similarity": "Cosine Similarity",
+        "tfidf_weight": 0.7,
+        "tag_weight": 0.3,
+        "matrix_path": "data/processed/features/combined_similarity.npy"
+    },
+    "experimental_model": {
+        "method": "Multi-Feature Content-Based Similarity",
+        "similarity": "Cosine Similarity",
+        "tfidf_weight": 0.6,
+        "tag_weight": 0.25,
+        "rating_weight": 0.15,
+        "matrix_path": "data/processed/features/experimental_similarity.npy"
+    },
+    "recommendation_parameters": {
+        "default_top_n": 5,
+        "exclude_selected_talk": true
+    },
+    "limitations": [
+        "No individual user interaction data is available.",
+        "Traditional collaborative filtering cannot be implemented.",
+        "Experimental weights have not been formally optimized."
+    ]
+}
