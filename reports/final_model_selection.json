@@ -1,0 +1,10 @@
+{
+    "selected_model": "TF-IDF",
+    "selection_basis": "Highest performance across all four evaluation metrics",
+    "evaluation_metrics": {
+        "Precision@5": 0.4394,
+        "Recall@5": 0.3685,
+        "NDCG@5": 0.4931,
+        "MAP@5": 0.3693
+    }
+}
