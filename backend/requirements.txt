@@ -1,0 +1,12 @@
+fastapi==0.123.2
+uvicorn==0.54.0
+pydantic==2.14.3
+pydantic-settings==2.16.3
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+SQLAlchemy==2.0.58
+alembic==1.20.1
+psycopg[binary]==3.3.9

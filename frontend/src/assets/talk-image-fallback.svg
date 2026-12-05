@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#17191d"/>
+  <path d="M0 552h1200M0 559h1200" stroke="#d9272e" stroke-width="7"/>
+  <path d="M0 132h1200M0 138h1200" stroke="#fff" stroke-opacity=".08"/>
+  <circle cx="1040" cy="302" r="220" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="1040" cy="302" r="154" stroke="#fff" stroke-opacity=".05"/>
+  <text x="76" y="308" fill="#d9272e" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="4">TEDWISE</text>
+  <text x="76" y="380" fill="#fff" font-family="Georgia,serif" font-size="48">Ideas worth</text>
+  <text x="76" y="438" fill="#fff" font-family="Georgia,serif" font-size="48">spreading.</text>
+</svg>
