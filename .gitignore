@@ -78,3 +78,23 @@ dist/
 # Local Python Environment Configuration
 # ==========================================
 .python-version
+
+# ==========================================
+# Frontend Dependencies and Build Cache
+# ==========================================
+node_modules/
+.vite/
+*.tsbuildinfo
+
+# ==========================================
+# Frontend Testing Artifacts
+# ==========================================
+playwright-report/
+test-results/
+coverage/
+
+# ==========================================
+# Generated Build Outputs
+# ==========================================
+.vercel/
+.netlify/
