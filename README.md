@@ -109,73 +109,22 @@ The system explores content-based filtering and multi-feature similarity techniq
 
 
 
-```text
-
 personalized-ted-talks-recommender/
-
-Göé
-
-Gö£GöÇGöÇ data/
-
-Göé   Gö£GöÇGöÇ raw/                       # Original datasets (not tracked)
-
-Göé   GööGöÇGöÇ processed/                 # Processed datasets (not tracked)
-
-Göé
-
-Gö£GöÇGöÇ notebooks/
-
-Göé   Gö£GöÇGöÇ 01_data_collection_and_eda.ipynb
-
-Göé   Gö£GöÇGöÇ 02_feature_engineering_vectorization.ipynb
-
-Göé   Gö£GöÇGöÇ 03_recommendation_engine.ipynb
-
-Göé   GööGöÇGöÇ 04_evaluation_metrics.ipynb
-
-Göé
-
-Gö£GöÇGöÇ documentation/
-
-Göé   Gö£GöÇGöÇ Module_3_Feature_Engineering.md
-
-Göé   Gö£GöÇGöÇ MODULE_4_RECOMMENDATION_ENGINE.md
-
-Göé   GööGöÇGöÇ MODULE_5_EVALUATION_METRICS.md
-
-Göé
-
-Gö£GöÇGöÇ models/
-
-Göé   GööGöÇGöÇ recommender_config.json
-
-Göé
-
-Gö£GöÇGöÇ reports/
-
-Göé   Gö£GöÇGöÇ data_quality_summary.md
-
-Göé   Gö£GöÇGöÇ final_model_selection.json
-
-Göé   Gö£GöÇGöÇ recommendation_evaluation_results.csv
-
-Göé   Gö£GöÇGöÇ recommendation_model_comparison.png
-
-Göé   GööGöÇGöÇ figures/
-
-Göé
-
-Gö£GöÇGöÇ src/
-
-Gö£GöÇGöÇ requirements.txt
-
-Gö£GöÇGöÇ .gitignore
-
-Gö£GöÇGöÇ LICENSE
-
-GööGöÇGöÇ README.md
-
-```
+â”‚
+â”œâ”€â”€ backend/
+â”œâ”€â”€ frontend/
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ raw/
+â”‚   â””â”€â”€ processed/
+â”œâ”€â”€ notebooks/
+â”œâ”€â”€ documentation/
+â”œâ”€â”€ models/
+â”œâ”€â”€ reports/
+â”œâ”€â”€ src/
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ LICENSE
+â””â”€â”€ README.md
 
 
 
@@ -265,7 +214,7 @@ Implemented multiple recommendation approaches:
 
 - Parsed aggregate audience ratings into 14 numerical categories.
 
-- Created a rating matrix of shape (2550 +ù 14).
+- Created a rating matrix of shape (2550 +Ã¹ 14).
 
 - Generated a normalized rating matrix.
 
