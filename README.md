@@ -12,6 +12,33 @@ This project aims to develop a recommendation system that helps users discover r
 
 The system explores content-based filtering and multi-feature similarity techniques to generate relevant recommendations.
 
+## TEDWise Application
+
+This repository also includes TEDWise, an interactive TED Talk discovery application built with a React frontend and FastAPI backend.
+
+The application supports:
+- TED Talk catalog browsing and search.
+- Individual TED Talk details.
+- TF-IDF-based recommendations.
+
+The backend uses the processed catalog, recommendation artifacts, and pinned catalog manifest.
+
+### Frontend Setup
+
+From the repository root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### Backend and Database
+
+The backend is built using FastAPI and requires PostgreSQL for database operations.
+
+Follow the backend configuration, database migration, and catalog import instructions before using the catalog API endpoints.
+
 ## Project Objectives
 
 - Collect and analyze TED Talks metadata and transcripts.
@@ -256,6 +283,17 @@ Execute the notebooks in sequence to reproduce the data collection, feature engi
 BCA Student | Machine Learning Enthusiast
 
 GitHub: [@MdDanish4300](https://github.com/MdDanish4300)
+
+## Data and Licensing
+
+The MIT License in [LICENSE](LICENSE) covers this project's software. It does not replace or extend the terms for third-party TED content included in the datasets.
+
+TED's published terms apply to talk transcripts and other TED content. Please review:
+
+- [TED Talks Usage Policy](https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy)
+- [TED Terms of Use](https://www.ted.com/about/our-organization/our-policies-terms/ted-com-terms-of-use)
+
+The image mapping and thumbnail documentation records the known reuse limitations for TED image URLs.
 
 ## License
 
