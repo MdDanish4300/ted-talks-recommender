@@ -1,0 +1,1 @@
+"""TEDWise FastAPI backend."""

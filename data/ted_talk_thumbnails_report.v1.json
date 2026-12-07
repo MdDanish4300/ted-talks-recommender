@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-05T16:10:09.766385+00:00",
+  "source_catalog": "data\\processed\\ted_talks_processed.csv",
+  "endpoint": "https://www.ted.com/services/v1/oembed.json",
+  "total_talks": 2550,
+  "valid_ted_urls": 2550,
+  "successful_thumbnails": 2541,
+  "failed_requests": 9,
+  "missing_thumbnail_urls": 0,
+  "invalid_urls": 0,
+  "duplicate_urls": 0,
+  "not_attempted": 0,
+  "success_percentage": 99.65,
+  "status_counts": {
+    "failed": 9,
+    "success": 2541
+  },
+  "run": {
+    "request_limit": 2540,
+    "sequential": true,
+    "delay_seconds": 1.0,
+    "timeout_seconds": 15.0
+  },
+  "image_bytes_downloaded": false,
+  "reuse_permission": "unresolved; oEmbed availability does not establish image reuse rights"
+}

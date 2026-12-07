@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F7F2F0"/>
+  <circle cx="600" cy="337" r="248" fill="#F1E5E2"/>
+  <circle cx="600" cy="337" r="193" stroke="#E2D1CC" stroke-width="3" stroke-dasharray="5 16"/>
+  <path d="M600 159c-101 0-183 82-183 183 0 101 82 183 183 183s183-82 183-183c0-101-82-183-183-183Z" fill="#fff" stroke="#30343B" stroke-width="12"/>
+  <path d="M600 206v272M464 342h272M503 245l194 194m0-194L503 439" stroke="#D9CBC7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M600 234c-42-47-119-18-119 40 0 41 36 53 61 71-26 20-46 41-36 75 9 32 46 48 83 26 37 22 74 6 83-26 10-34-10-55-36-75 25-18 61-30 61-71 0-58-77-87-119-40Z" fill="#D9272E"/>
+  <path d="M600 249v189M526 324h148m-134-52 107 107m0-107L540 379" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+  <circle cx="600" cy="164" r="15" fill="#D9272E"/><circle cx="777" cy="342" r="15" fill="#C7A987"/><circle cx="600" cy="520" r="15" fill="#30343B"/><circle cx="423" cy="342" r="15" fill="#C7A987"/>
+  <path d="M190 208h112M898 208h112M190 469h112M898 469h112" stroke="#D8C7C2" stroke-width="10" stroke-linecap="round"/>
+</svg>
