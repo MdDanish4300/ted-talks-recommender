@@ -228,3 +228,5 @@ models/*
 !models/recommender_config.json
 *.pkl
 *.joblib
+# Production environment secrets
+.env.production
