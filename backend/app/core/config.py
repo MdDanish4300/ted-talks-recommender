@@ -20,7 +20,7 @@ class Settings(BaseSettings):
 
     catalog_path: Path = REPOSITORY_ROOT / "data/processed/ted_talks_processed.csv"
     thumbnail_mapping_path: Path = REPOSITORY_ROOT / "data/ted_talk_thumbnails.v1.csv"
-    manifest_path: Path = BACKEND_DIR / "artifacts/tfidf-catalog-manifest.v1.json"
+    manifest_path: Path = BACKEND_DIR / "artifacts/tfidf-catalog-manifest.v2.json"
     vectorizer_path: Path = REPOSITORY_ROOT / "models/tfidf_vectorizer.pkl"
     tfidf_matrix_path: Path = REPOSITORY_ROOT / "data/processed/features/tfidf_matrix.npz"
     similarity_matrix_path: Path = REPOSITORY_ROOT / "data/processed/features/tfidf_similarity.npy"
