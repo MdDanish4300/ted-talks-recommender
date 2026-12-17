@@ -1,8 +1,36 @@
-# Personalized TED Talks Recommendation System Using Machine Learning
+# TEDWise – TED Talks Recommendation Platform
 
-A machine learning-based recommendation system that helps users discover relevant TED Talks using textual content, topic tags, and audience rating features.
+### Discover ideas worth spreading. Get recommendations worth watching.
 
-**Internship:** Infosys Springboard Virtual Internship 7.0
+TEDWise is a machine learning-powered TED Talk discovery and recommendation platform designed to help users explore talks and discover relevant content through textual analysis, topic tags, and audience rating features.
+
+Built as part of the Infosys Springboard Virtual Internship 7.0, the project combines machine learning techniques with a modern web application to make TED Talk discovery more accessible and engaging.
+
+---
+
+## 🌐 Live Application
+
+Explore TEDWise:
+
+**[Launch TEDWise →](https://ted-talks-recommender.vercel.app/)**
+
+Discover TED Talks through an interactive web application powered by machine learning-based recommendations.
+
+## 📸 Project Preview
+
+### Homepage
+
+![TEDWise Homepage](screenshots/01-homepage-hero.webp)
+
+## ✨ Key Features
+
+- **TED Talk Discovery:** Explore a catalog of TED Talks across diverse topics.
+- **Search and Browse:** Find talks using available catalog information.
+- **Talk Details:** Access individual TED Talk information.
+- **Content-Based Recommendations:** Discover similar talks using TF-IDF text similarity.
+- **Tag-Based Recommendations:** Find related talks through topic tags.
+- **Multi-Feature Recommendation:** Experiment with combined textual, tag, and audience rating similarities.
+- **Interactive Web Interface:** Explore TED Talks through a React-based frontend.
 
 ## Project Overview
 
@@ -49,22 +77,40 @@ Follow the backend configuration, database migration, and catalog import instruc
 - Evaluate recommendation approaches using ranking metrics.
 - Develop an interactive recommendation application.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
+| Category | Technologies |
 |---|---|
-| Python | Core programming language |
-| Pandas | Data manipulation |
-| NumPy | Numerical computations |
-| Scikit-learn | Machine learning and feature extraction |
-| TF-IDF | Text vectorization |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Jupyter Notebook | Development and experimentation |
-| FastAPI | Backend API |
-| React | Frontend development |
-| TypeScript | Frontend programming |
-| Vite | Frontend build tooling |
+| **Programming Language** | Python |
+| **Machine Learning** | Scikit-learn, TF-IDF, NumPy, Pandas |
+| **Data Visualization** | Matplotlib, Seaborn |
+| **Backend** | FastAPI, Python |
+| **Frontend** | React, TypeScript, Vite |
+| **Database** | PostgreSQL |
+| **Development Tools** | Jupyter Notebook, Git, GitHub |
+
+## 🏗️ System Architecture
+
+TEDWise follows a client-server architecture in which the React frontend communicates with a FastAPI backend. The backend handles application requests, interacts with PostgreSQL, and uses machine learning components to generate TED Talk recommendations.
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[FastAPI Backend]
+
+    C --> D[PostgreSQL Database]
+    C --> E[Recommendation Engine]
+
+    E --> F[TF-IDF Vectorizer]
+    E --> G[Tag-Based Similarity]
+    E --> H[Recommendation Results]
+
+    D --> C
+    H --> C
+    C --> B
+    B --> A
+```
+
 
 ## Project Structure
 
