@@ -155,7 +155,7 @@ https://github.com/MdDanish4300/ted-talks-recommender
 BCA Student | Machine Learning & Software Development Enthusiast
 
 - GitHub: https://github.com/MdDanish4300
-- LinkedIn: https://www.linkedin.com/in/md-danish/
+- LinkedIn: https://www.linkedin.com/in/md-danish-7b4881322
 
 ## License
 
