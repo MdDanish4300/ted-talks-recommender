@@ -240,29 +240,31 @@ Detailed technical documentation for the completed project modules:
 
 ## Installation and Setup
 
+Follow these steps to set up the TEDWise project locally.
+
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/MdDanish4300/ted-talks-recommender.git
 ```
 
-### 2. Navigate to the project
+### 2. Navigate to the project directory
 
 ```bash
-cd personalized-ted-talks-recommender
+cd ted-talks-recommender
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Python virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the virtual environment
 
 **Windows:**
 
-```powershell
+```bash
 .venv\Scripts\activate
 ```
 
@@ -272,7 +274,7 @@ python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 5. Install dependencies
+### 5. Install Python dependencies
 
 ```bash
 pip install -r requirements.txt
