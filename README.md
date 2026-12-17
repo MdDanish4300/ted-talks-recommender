@@ -20,7 +20,7 @@ Discover TED Talks through an interactive web application powered by machine lea
 
 ### Homepage
 
-![TEDWise Homepage](screenshots/01-homepage-hero.webp)
+![TEDWise Homepage](screenshots/01-homepage-hero.webp.png)
 
 ## ✨ Key Features
 
