@@ -243,7 +243,7 @@ Detailed technical documentation for the completed project modules:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/springboardmentor620-ai/personalized-ted-talks-recommender.git
+git clone https://github.com/MdDanish4300/ted-talks-recommender.git
 ```
 
 ### 2. Navigate to the project
