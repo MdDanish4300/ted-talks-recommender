@@ -112,41 +112,25 @@ flowchart TD
 ```
 
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
-personalized-ted-talks-recommender/
+ted-talks-recommender/
 │
-├── data/
-│   ├── raw/                       # Original datasets (not tracked)
-│   └── processed/                 # Processed datasets (not tracked)
+├── backend/              # FastAPI backend
+├── frontend/             # React + TypeScript frontend
+├── data/                 # TED Talks datasets and processed data
+├── documentation/        # Project and technical documentation
+├── models/               # Recommendation model artifacts
+├── notebooks/            # Jupyter notebooks for ML development
+├── reports/              # Evaluation results and visualizations
+├── screenshots/          # Application screenshots
+├── scripts/              # Utility and automation scripts
 │
-├── notebooks/
-│   ├── 01_data_collection_and_eda.ipynb
-│   ├── 02_feature_engineering_vectorization.ipynb
-│   ├── 03_recommendation_engine.ipynb
-│   └── 04_evaluation_metrics.ipynb
-│
-├── documentation/
-│   ├── Module_3_Feature_Engineering.md
-│   ├── MODULE_4_RECOMMENDATION_ENGINE.md
-│   └── MODULE_5_EVALUATION_METRICS.md
-│
-├── models/
-│   └── recommender_config.json
-│
-├── reports/
-│   ├── data_quality_summary.md
-│   ├── final_model_selection.json
-│   ├── recommendation_evaluation_results.csv
-│   ├── recommendation_model_comparison.png
-│   └── figures/
-│
-├── src/
-├── requirements.txt
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## Implementation Progress
